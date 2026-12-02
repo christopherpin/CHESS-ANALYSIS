@@ -1,7 +1,7 @@
 {
  "source": "Lichess open puzzle database (CC0), database.lichess.org",
- "scanned": 6193530,
- "eligible": 3795477,
+ "scanned": 6217718,
+ "eligible": 3847899,
  "rating": {
   "400": 2500,
   "500": 2500,
@@ -29,748 +29,748 @@
   "2700": 2500,
   "2800": 2500,
   "2900": 2500,
-  "3000": 475
+  "3000": 474
  },
  "theme": {
   "hangingPiece": {
-   "n": 3324,
+   "n": 3348,
    "min": 399,
-   "max": 3079,
-   "available": 135620
+   "max": 3088,
+   "available": 137526
   },
   "middlegame": {
-   "n": 3680,
+   "n": 3686,
    "min": 399,
-   "max": 3271,
-   "available": 1727454
+   "max": 3189,
+   "available": 1750734
   },
   "endgame": {
    "n": 3750,
    "min": 399,
-   "max": 3174,
-   "available": 1870078
+   "max": 3188,
+   "available": 1896645
   },
   "rookEndgame": {
-   "n": 3528,
+   "n": 3546,
    "min": 399,
-   "max": 3156,
-   "available": 200176
+   "max": 3132,
+   "available": 202907
   },
   "fork": {
-   "n": 3280,
+   "n": 3284,
    "min": 399,
-   "max": 3124,
-   "available": 517473
+   "max": 3125,
+   "available": 524167
   },
   "mate": {
-   "n": 3303,
+   "n": 3288,
    "min": 399,
-   "max": 3003,
-   "available": 1148068
+   "max": 2938,
+   "available": 1169598
   },
   "mateIn2": {
-   "n": 2978,
+   "n": 2960,
    "min": 399,
-   "max": 2682,
-   "available": 494438
+   "max": 2721,
+   "available": 502523
   },
   "operaMate": {
-   "n": 2697,
+   "n": 2699,
    "min": 399,
-   "max": 2751,
-   "available": 37467
+   "max": 2830,
+   "available": 37759
   },
   "interference": {
-   "n": 2598,
+   "n": 2600,
    "min": 558,
-   "max": 3029,
-   "available": 15098
+   "max": 3033,
+   "available": 15257
   },
   "kingsideAttack": {
-   "n": 3519,
+   "n": 3530,
    "min": 399,
-   "max": 3153,
-   "available": 325922
+   "max": 3177,
+   "available": 331321
   },
   "exposedKing": {
-   "n": 3043,
+   "n": 3080,
    "min": 406,
-   "max": 3176,
-   "available": 122560
+   "max": 3125,
+   "available": 123973
   },
   "skewer": {
-   "n": 3095,
+   "n": 3115,
    "min": 444,
-   "max": 3048,
-   "available": 90089
+   "max": 2993,
+   "available": 91321
   },
   "mateIn1": {
-   "n": 2538,
+   "n": 2534,
    "min": 399,
-   "max": 2485,
-   "available": 482690
+   "max": 2401,
+   "available": 493997
   },
   "opening": {
-   "n": 3211,
+   "n": 3218,
    "min": 399,
-   "max": 3046,
-   "available": 197945
+   "max": 3105,
+   "available": 200520
   },
   "discoveredAttack": {
-   "n": 3270,
+   "n": 3279,
    "min": 400,
-   "max": 3126,
-   "available": 210910
+   "max": 3156,
+   "available": 213375
   },
   "sacrifice": {
-   "n": 3316,
+   "n": 3323,
    "min": 399,
-   "max": 3126,
-   "available": 312169
+   "max": 3136,
+   "available": 315799
   },
   "quietMove": {
-   "n": 3419,
+   "n": 3425,
    "min": 400,
-   "max": 3176,
-   "available": 144339
+   "max": 3196,
+   "available": 145802
   },
   "bishopEndgame": {
-   "n": 3278,
-   "min": 399,
-   "max": 3134,
-   "available": 52130
+   "n": 3276,
+   "min": 400,
+   "max": 3110,
+   "available": 52745
   },
   "deflection": {
-   "n": 3070,
+   "n": 3068,
    "min": 441,
-   "max": 3087,
-   "available": 181524
+   "max": 3071,
+   "available": 183666
   },
   "pin": {
-   "n": 3192,
-   "min": 399,
-   "max": 3271,
-   "available": 244605
+   "n": 3217,
+   "min": 415,
+   "max": 3196,
+   "available": 247268
   },
   "morphysMate": {
-   "n": 2084,
-   "min": 437,
-   "max": 2826,
-   "available": 4932
+   "n": 2077,
+   "min": 401,
+   "max": 2755,
+   "available": 4949
   },
   "smotheredMate": {
-   "n": 1735,
-   "min": 400,
-   "max": 2607,
-   "available": 15485
+   "n": 1734,
+   "min": 419,
+   "max": 2286,
+   "available": 15741
   },
   "advancedPawn": {
-   "n": 3324,
+   "n": 3318,
    "min": 399,
    "max": 3157,
-   "available": 246129
+   "available": 249272
   },
   "attraction": {
-   "n": 3056,
-   "min": 400,
-   "max": 3126,
-   "available": 159411
+   "n": 3060,
+   "min": 433,
+   "max": 3125,
+   "available": 161252
   },
   "promotion": {
-   "n": 3271,
+   "n": 3266,
    "min": 399,
    "max": 3157,
-   "available": 95555
+   "available": 96862
   },
   "mateIn3": {
-   "n": 2853,
+   "n": 2850,
    "min": 399,
-   "max": 2841,
-   "available": 142101
+   "max": 2844,
+   "available": 143913
   },
   "cornerMate": {
-   "n": 2174,
-   "min": 401,
-   "max": 2800,
-   "available": 7511
+   "n": 2166,
+   "min": 399,
+   "max": 2797,
+   "available": 7531
   },
   "defensiveMove": {
-   "n": 3219,
-   "min": 445,
-   "max": 3174,
-   "available": 213914
+   "n": 3208,
+   "min": 410,
+   "max": 3196,
+   "available": 215994
   },
   "backRankMate": {
-   "n": 2648,
+   "n": 2647,
    "min": 399,
-   "max": 2679,
-   "available": 96992
+   "max": 2758,
+   "available": 99150
   },
   "queenEndgame": {
    "n": 3228,
    "min": 399,
-   "max": 3032,
-   "available": 45269
+   "max": 3042,
+   "available": 45892
   },
   "queenRookEndgame": {
-   "n": 3127,
+   "n": 3144,
    "min": 399,
-   "max": 3033,
-   "available": 26022
+   "max": 3025,
+   "available": 26403
   },
   "clearance": {
-   "n": 2976,
-   "min": 458,
-   "max": 3118,
-   "available": 51522
+   "n": 2991,
+   "min": 413,
+   "max": 3110,
+   "available": 52000
   },
   "enPassant": {
-   "n": 1945,
-   "min": 795,
-   "max": 3108,
-   "available": 5359
+   "n": 1951,
+   "min": 794,
+   "max": 3092,
+   "available": 5403
   },
   "pawnEndgame": {
-   "n": 3291,
+   "n": 3283,
    "min": 400,
-   "max": 3108,
-   "available": 143546
+   "max": 3124,
+   "available": 145594
   },
   "knightEndgame": {
-   "n": 3268,
+   "n": 3266,
    "min": 399,
    "max": 3157,
-   "available": 31554
+   "available": 31932
   },
   "queensideAttack": {
-   "n": 3131,
+   "n": 3129,
    "min": 399,
-   "max": 3023,
-   "available": 58682
+   "max": 3069,
+   "available": 59503
   },
   "pillsburysMate": {
-   "n": 2760,
+   "n": 2770,
    "min": 399,
-   "max": 2921,
-   "available": 37543
+   "max": 2918,
+   "available": 37848
   },
   "attackingF2F7": {
-   "n": 3037,
+   "n": 3023,
    "min": 399,
-   "max": 2941,
-   "available": 29226
+   "max": 2934,
+   "available": 29649
   },
   "trappedPiece": {
-   "n": 2642,
-   "min": 527,
-   "max": 3009,
-   "available": 47350
+   "n": 2660,
+   "min": 506,
+   "max": 3046,
+   "available": 47827
   },
   "hookMate": {
-   "n": 2045,
-   "min": 413,
-   "max": 2695,
-   "available": 7601
+   "n": 2049,
+   "min": 411,
+   "max": 2662,
+   "available": 7724
   },
   "intermezzo": {
-   "n": 2676,
-   "min": 730,
-   "max": 3128,
-   "available": 49089
+   "n": 2683,
+   "min": 710,
+   "max": 3070,
+   "available": 49624
   },
   "discoveredCheck": {
    "n": 3077,
-   "min": 418,
-   "max": 3176,
-   "available": 74766
+   "min": 401,
+   "max": 3112,
+   "available": 74812
   },
   "capturingDefender": {
    "n": 2606,
-   "min": 478,
-   "max": 2987,
-   "available": 29057
+   "min": 476,
+   "max": 3017,
+   "available": 29368
   },
   "swallowstailMate": {
-   "n": 2141,
-   "min": 402,
-   "max": 2709,
-   "available": 5674
+   "n": 2148,
+   "min": 399,
+   "max": 2754,
+   "available": 5701
   },
   "doubleCheck": {
-   "n": 2884,
-   "min": 418,
-   "max": 3176,
-   "available": 23267
+   "n": 2869,
+   "min": 439,
+   "max": 3059,
+   "available": 23483
   },
   "arabianMate": {
-   "n": 2122,
-   "min": 405,
-   "max": 2901,
-   "available": 5628
+   "n": 2115,
+   "min": 411,
+   "max": 2798,
+   "available": 5696
   },
   "zugzwang": {
    "n": 3071,
    "min": 400,
    "max": 3109,
-   "available": 40370
+   "available": 40896
   },
   "mateIn4": {
-   "n": 2548,
-   "min": 400,
-   "max": 2901,
-   "available": 23288
+   "n": 2546,
+   "min": 420,
+   "max": 2933,
+   "available": 23568
   },
   "epauletteMate": {
-   "n": 2539,
+   "n": 2535,
    "min": 399,
-   "max": 2803,
-   "available": 14586
+   "max": 2820,
+   "available": 14656
   },
   "vukovicMate": {
    "n": 1552,
    "min": 425,
-   "max": 2751,
-   "available": 2021
+   "max": 2782,
+   "available": 2027
   },
   "dovetailMate": {
-   "n": 1680,
-   "min": 618,
-   "max": 2841,
-   "available": 3232
+   "n": 1692,
+   "min": 616,
+   "max": 2769,
+   "available": 3261
   },
   "triangleMate": {
-   "n": 1889,
-   "min": 547,
-   "max": 2775,
-   "available": 5684
+   "n": 1896,
+   "min": 553,
+   "max": 2789,
+   "available": 5698
   },
   "balestraMate": {
    "n": 1152,
-   "min": 655,
-   "max": 2826,
-   "available": 1152
+   "min": 638,
+   "max": 2544,
+   "available": 1157
   },
   "killBoxMate": {
-   "n": 2109,
+   "n": 2121,
    "min": 412,
-   "max": 2865,
-   "available": 4044
+   "max": 2798,
+   "available": 4057
   },
   "xRayAttack": {
-   "n": 2577,
-   "min": 527,
-   "max": 3153,
-   "available": 15677
+   "n": 2586,
+   "min": 520,
+   "max": 3177,
+   "available": 15860
   },
   "anastasiaMate": {
-   "n": 1874,
-   "min": 426,
-   "max": 2630,
-   "available": 5693
+   "n": 1887,
+   "min": 419,
+   "max": 2551,
+   "available": 5738
   },
   "blindSwineMate": {
-   "n": 1768,
+   "n": 1770,
    "min": 548,
-   "max": 2789,
-   "available": 4588
+   "max": 2762,
+   "available": 4612
   },
   "collinearMove": {
-   "n": 2319,
-   "min": 767,
-   "max": 3027,
-   "available": 4878
+   "n": 2330,
+   "min": 791,
+   "max": 3028,
+   "available": 4938
   },
   "bodenMate": {
-   "n": 1558,
+   "n": 1541,
    "min": 399,
-   "max": 2372,
-   "available": 2642
+   "max": 2334,
+   "available": 2659
   },
   "doubleBishopMate": {
-   "n": 1124,
-   "min": 399,
-   "max": 2583,
-   "available": 2491
+   "n": 1120,
+   "min": 403,
+   "max": 2498,
+   "available": 2518
   },
   "mateIn5": {
-   "n": 2200,
-   "min": 887,
-   "max": 3003,
-   "available": 5552
+   "n": 2194,
+   "min": 874,
+   "max": 2938,
+   "available": 5593
   },
   "castling": {
-   "n": 1365,
-   "min": 904,
-   "max": 3009,
-   "available": 1614
+   "n": 1370,
+   "min": 955,
+   "max": 3105,
+   "available": 1628
   },
   "underPromotion": {
-   "n": 924,
-   "min": 665,
-   "max": 2941,
-   "available": 924
+   "n": 935,
+   "min": 650,
+   "max": 2979,
+   "available": 935
   }
  },
  "opening": {
   "Kings_Pawn_Game": {
-   "n": 2273,
+   "n": 2256,
    "min": 399,
-   "max": 2911,
-   "available": 10942
+   "max": 2948,
+   "available": 11084
   },
   "Horwitz_Defense": {
-   "n": 2142,
+   "n": 2158,
    "min": 399,
    "max": 2947,
-   "available": 6083
+   "available": 6181
   },
   "Scandinavian_Defense": {
-   "n": 2458,
+   "n": 2463,
    "min": 399,
-   "max": 2950,
-   "available": 34696
+   "max": 2984,
+   "available": 35236
   },
   "Scotch_Game": {
-   "n": 2392,
+   "n": 2393,
    "min": 399,
-   "max": 3066,
-   "available": 22188
+   "max": 3009,
+   "available": 22488
   },
   "Alekhine_Defense": {
-   "n": 2196,
+   "n": 2195,
    "min": 399,
-   "max": 3050,
-   "available": 7294
+   "max": 3052,
+   "available": 7390
   },
   "Sicilian_Defense": {
-   "n": 2666,
+   "n": 2674,
    "min": 399,
-   "max": 3087,
-   "available": 125308
+   "max": 3049,
+   "available": 127057
   },
   "Ruy_Lopez": {
-   "n": 2430,
+   "n": 2408,
    "min": 399,
-   "max": 2969,
-   "available": 23607
+   "max": 2983,
+   "available": 23909
   },
   "Pirc_Defense": {
    "n": 2314,
    "min": 399,
-   "max": 2976,
-   "available": 11955
+   "max": 2977,
+   "available": 12132
   },
   "Slav_Defense": {
-   "n": 2239,
+   "n": 2244,
    "min": 399,
-   "max": 2909,
-   "available": 10393
+   "max": 2948,
+   "available": 10524
   },
   "Caro-Kann_Defense": {
-   "n": 2473,
+   "n": 2487,
    "min": 399,
-   "max": 3002,
-   "available": 45959
+   "max": 3105,
+   "available": 46748
   },
   "Three_Knights_Opening": {
-   "n": 1921,
+   "n": 1919,
    "min": 399,
-   "max": 2941,
-   "available": 3157
+   "max": 2897,
+   "available": 3209
   },
   "Queens_Pawn_Game": {
-   "n": 2488,
+   "n": 2490,
    "min": 399,
-   "max": 3017,
-   "available": 48604
+   "max": 3088,
+   "available": 49386
   },
   "French_Defense": {
-   "n": 2513,
+   "n": 2500,
    "min": 399,
-   "max": 3046,
-   "available": 52445
+   "max": 3000,
+   "available": 53236
   },
   "Modern_Defense": {
-   "n": 2303,
+   "n": 2318,
    "min": 399,
-   "max": 2944,
-   "available": 11706
+   "max": 2948,
+   "available": 11885
   },
   "Russian_Game": {
-   "n": 2340,
+   "n": 2337,
    "min": 399,
-   "max": 2997,
-   "available": 11986
+   "max": 2974,
+   "available": 11987
   },
   "Kings_Gambit_Accepted": {
-   "n": 2380,
-   "min": 400,
-   "max": 3051,
-   "available": 12090
+   "n": 2369,
+   "min": 399,
+   "max": 3028,
+   "available": 12255
   },
   "English_Opening": {
-   "n": 2349,
+   "n": 2348,
    "min": 399,
-   "max": 3003,
-   "available": 25461
+   "max": 2955,
+   "available": 25815
   },
   "Italian_Game": {
-   "n": 2480,
+   "n": 2494,
    "min": 399,
-   "max": 2978,
-   "available": 45159
+   "max": 3059,
+   "available": 45735
   },
   "Philidor_Defense": {
-   "n": 2315,
+   "n": 2305,
    "min": 399,
-   "max": 2993,
-   "available": 14470
+   "max": 2997,
+   "available": 14661
   },
   "Ponziani_Opening": {
-   "n": 2014,
+   "n": 2012,
    "min": 399,
    "max": 3039,
-   "available": 3507
+   "available": 3566
   },
   "Kings_Gambit": {
    "n": 1708,
    "min": 399,
-   "max": 2882,
-   "available": 2404
+   "max": 2945,
+   "available": 2439
   },
   "Indian_Defense": {
-   "n": 2391,
-   "min": 399,
-   "max": 3025,
-   "available": 21760
-  },
-  "Dutch_Defense": {
-   "n": 2149,
-   "min": 399,
-   "max": 3023,
-   "available": 5534
-  },
-  "Queens_Gambit_Declined": {
-   "n": 2454,
-   "min": 399,
-   "max": 3009,
-   "available": 29322
-  },
-  "Polish_Opening": {
-   "n": 1901,
-   "min": 399,
-   "max": 2868,
-   "available": 2782
-  },
-  "Englund_Gambit_Declined": {
-   "n": 1495,
-   "min": 399,
-   "max": 2686,
-   "available": 1551
-  },
-  "Kings_Knight_Opening": {
-   "n": 1490,
-   "min": 400,
-   "max": 2905,
-   "available": 1624
-  },
-  "Grunfeld_Defense": {
-   "n": 1743,
-   "min": 400,
-   "max": 2857,
-   "available": 2563
-  },
-  "Nimzo-Larsen_Attack": {
-   "n": 2213,
-   "min": 399,
-   "max": 2936,
-   "available": 7601
-  },
-  "Englund_Gambit": {
-   "n": 2140,
-   "min": 399,
-   "max": 2939,
-   "available": 6290
-  },
-  "Bird_Opening": {
-   "n": 2177,
+   "n": 2370,
    "min": 399,
    "max": 2958,
-   "available": 6047
+   "available": 22019
+  },
+  "Dutch_Defense": {
+   "n": 2142,
+   "min": 399,
+   "max": 2954,
+   "available": 5644
+  },
+  "Queens_Gambit_Declined": {
+   "n": 2461,
+   "min": 399,
+   "max": 2983,
+   "available": 29775
+  },
+  "Polish_Opening": {
+   "n": 1912,
+   "min": 399,
+   "max": 2812,
+   "available": 2825
+  },
+  "Englund_Gambit_Declined": {
+   "n": 1513,
+   "min": 399,
+   "max": 2875,
+   "available": 1577
+  },
+  "Kings_Knight_Opening": {
+   "n": 1512,
+   "min": 400,
+   "max": 2824,
+   "available": 1641
+  },
+  "Grunfeld_Defense": {
+   "n": 1753,
+   "min": 400,
+   "max": 2909,
+   "available": 2602
+  },
+  "Nimzo-Larsen_Attack": {
+   "n": 2205,
+   "min": 399,
+   "max": 2953,
+   "available": 7705
+  },
+  "Englund_Gambit": {
+   "n": 2129,
+   "min": 399,
+   "max": 2989,
+   "available": 6462
+  },
+  "Bird_Opening": {
+   "n": 2174,
+   "min": 399,
+   "max": 2925,
+   "available": 6171
   },
   "Bishops_Opening": {
-   "n": 2282,
+   "n": 2292,
    "min": 399,
    "max": 2970,
-   "available": 10838
+   "available": 10997
   },
   "Center_Game": {
-   "n": 2083,
-   "min": 400,
-   "max": 2932,
-   "available": 4264
+   "n": 2084,
+   "min": 399,
+   "max": 3008,
+   "available": 4351
   },
   "Zukertort_Opening": {
-   "n": 2305,
-   "min": 399,
-   "max": 2932,
-   "available": 12505
-  },
-  "English_Defense": {
-   "n": 1828,
-   "min": 399,
-   "max": 3046,
-   "available": 2509
-  },
-  "Queens_Gambit_Accepted": {
-   "n": 2213,
-   "min": 399,
-   "max": 2937,
-   "available": 7991
-  },
-  "Kings_Gambit_Declined": {
-   "n": 2200,
-   "min": 399,
-   "max": 2974,
-   "available": 6309
-  },
-  "Blackmar-Diemer_Gambit": {
-   "n": 1940,
-   "min": 399,
-   "max": 2873,
-   "available": 2974
-  },
-  "Four_Knights_Game": {
    "n": 2312,
    "min": 399,
-   "max": 2977,
-   "available": 11934
+   "max": 2942,
+   "available": 12700
+  },
+  "English_Defense": {
+   "n": 1831,
+   "min": 399,
+   "max": 3007,
+   "available": 2545
+  },
+  "Queens_Gambit_Accepted": {
+   "n": 2209,
+   "min": 399,
+   "max": 2905,
+   "available": 8100
+  },
+  "Kings_Gambit_Declined": {
+   "n": 2195,
+   "min": 399,
+   "max": 2957,
+   "available": 6386
+  },
+  "Blackmar-Diemer_Gambit": {
+   "n": 1943,
+   "min": 399,
+   "max": 2957,
+   "available": 3009
+  },
+  "Four_Knights_Game": {
+   "n": 2317,
+   "min": 399,
+   "max": 2970,
+   "available": 12081
   },
   "Kings_Indian_Attack": {
-   "n": 1853,
-   "min": 405,
-   "max": 2816,
-   "available": 2781
+   "n": 1843,
+   "min": 400,
+   "max": 2799,
+   "available": 2816
   },
   "Nimzowitsch_Defense": {
-   "n": 2190,
+   "n": 2188,
    "min": 399,
-   "max": 3103,
-   "available": 7691
+   "max": 3008,
+   "available": 7789
   },
   "Rapport-Jobava_System": {
-   "n": 1867,
+   "n": 1881,
    "min": 399,
-   "max": 2860,
-   "available": 2952
+   "max": 2863,
+   "available": 3011
   },
   "Benoni_Defense": {
-   "n": 2219,
+   "n": 2217,
    "min": 399,
-   "max": 2909,
-   "available": 7707
+   "max": 2910,
+   "available": 7819
   },
   "Elephant_Gambit": {
-   "n": 2002,
+   "n": 2007,
    "min": 399,
-   "max": 2861,
-   "available": 3405
+   "max": 2845,
+   "available": 3481
   },
   "Grob_Opening": {
-   "n": 1636,
+   "n": 1640,
    "min": 399,
    "max": 2782,
-   "available": 2226
+   "available": 2245
   },
   "Nimzo-Indian_Defense": {
-   "n": 2126,
+   "n": 2119,
    "min": 399,
    "max": 2902,
-   "available": 4695
+   "available": 4752
   },
   "Vienna_Game": {
-   "n": 2329,
+   "n": 2323,
    "min": 399,
-   "max": 2940,
-   "available": 11801
+   "max": 2941,
+   "available": 11941
   },
   "Petrovs_Defense": {
-   "n": 2080,
+   "n": 2088,
    "min": 399,
-   "max": 3010,
-   "available": 5400
+   "max": 2962,
+   "available": 5594
   },
   "Owen_Defense": {
    "n": 2156,
    "min": 399,
-   "max": 2926,
-   "available": 5799
+   "max": 2893,
+   "available": 5877
   },
   "Kings_Indian_Defense": {
-   "n": 2170,
+   "n": 2203,
    "min": 399,
-   "max": 2974,
-   "available": 7533
+   "max": 2978,
+   "available": 7647
   },
   "Englund_Gambit_Complex": {
-   "n": 1901,
-   "min": 399,
-   "max": 2926,
-   "available": 2892
+   "n": 1895,
+   "min": 400,
+   "max": 3020,
+   "available": 2890
   },
   "Van_Geet_Opening": {
-   "n": 1587,
-   "min": 400,
-   "max": 2893,
-   "available": 1837
+   "n": 1593,
+   "min": 399,
+   "max": 2900,
+   "available": 1868
   },
   "Hungarian_Opening": {
-   "n": 2029,
+   "n": 2035,
    "min": 400,
-   "max": 2944,
-   "available": 3824
+   "max": 2881,
+   "available": 3866
   },
   "Semi-Slav_Defense": {
    "n": 2089,
    "min": 399,
-   "max": 2968,
-   "available": 4108
-  },
-  "Danish_Gambit": {
-   "n": 1695,
-   "min": 399,
-   "max": 2914,
-   "available": 2031
-  },
-  "Vant_Kruijs_Opening": {
-   "n": 2058,
-   "min": 399,
-   "max": 2938,
-   "available": 4335
+   "max": 2926,
+   "available": 4149
   },
   "Danish_Gambit_Accepted": {
-   "n": 1774,
+   "n": 1792,
    "min": 399,
-   "max": 2879,
-   "available": 2126
+   "max": 2835,
+   "available": 2170
+  },
+  "Danish_Gambit": {
+   "n": 1699,
+   "min": 399,
+   "max": 2958,
+   "available": 2044
+  },
+  "Vant_Kruijs_Opening": {
+   "n": 2059,
+   "min": 399,
+   "max": 2927,
+   "available": 4417
   },
   "Catalan_Opening": {
-   "n": 1503,
-   "min": 425,
-   "max": 2796,
-   "available": 1556
+   "n": 1510,
+   "min": 400,
+   "max": 2832,
+   "available": 1590
   },
   "Trompowsky_Attack": {
-   "n": 1808,
+   "n": 1823,
    "min": 399,
-   "max": 2851,
-   "available": 2605
+   "max": 2888,
+   "available": 2642
   },
   "Rat_Defense": {
-   "n": 1818,
+   "n": 1820,
    "min": 399,
-   "max": 2938,
-   "available": 2704
+   "max": 3009,
+   "available": 2730
   }
  }
 }
